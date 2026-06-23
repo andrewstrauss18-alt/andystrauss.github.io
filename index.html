@@ -177,6 +177,12 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
 .beyond .photo img{width:100%;height:100%;object-fit:cover}
 .beyond p{color:var(--ink-soft);font-size:16px}
 @media(max-width:880px){.beyond{grid-template-columns:1fr}.beyond .photo{max-width:300px}}
+.subp .ph.contain,.card .media.contain{background:#fff}
+.subp .ph.contain img,.card .media.contain img{object-fit:contain;padding:12px}
+.banner.fit{background:var(--ink)}
+.banner.fit img{height:400px;width:100%;object-fit:contain}
+@media(max-width:880px){.banner.fit img{height:280px}}
+.beyond .photo img{object-position:50% 18%}
 </style>
 </head>
 <body>
@@ -269,7 +275,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
 
     <div class="sub-projects">
       <div class="subp reveal">
-        <div class="ph"><img data-src="images/capture-device.png" alt="Multi-camera capture device" ph="Capture device"></div>
+        <div class="ph contain"><img data-src="images/capture-device.png" alt="Multi-camera capture device" ph="Capture device"></div>
         <div class="body"><h4>Multi-Camera 3D Capture Device</h4><p>Owned mechanical design across the full development cycle — concept, DFM, vendor selection, and contract-manufacturing handoff — integrating optics, compute, and operator hardware into a ruggedized unit engineered for field deployment.</p></div>
       </div>
       <div class="subp reveal">
@@ -288,7 +294,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
     <div class="cards">
 
       <div class="card reveal">
-        <div class="media"><img data-src="images/mri-actuator.jpg" alt="MRI actuator" ph="MRI actuator"><span class="feat">Featured</span></div>
+        <div class="media contain"><img data-src="images/mri-actuator.jpg" alt="MRI actuator" ph="MRI actuator"><span class="feat">Featured</span></div>
         <div class="body">
           <div class="kicker">Medical Robotics</div>
           <h3>MRI-Safe Piezoelectric Harmonic Actuator</h3>
@@ -316,7 +322,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
       </div>
 
       <div class="card reveal">
-        <div class="media"><img data-src="x" alt="Haptic VR gloves" ph="Haptic VR gloves"></div>
+        <div class="media"><img data-src="images/vr-glove.jpg" alt="Haptic VR gloves" ph="Haptic VR gloves"></div>
         <div class="body">
           <div class="kicker">Soft Robotics · Haptics</div>
           <h3>Haptic VR Gloves &amp; Jam-Packing Gripper</h3>
@@ -334,7 +340,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
     <div class="sec-label reveal"><span class="num">04 /</span> Foundations &amp; Range</div>
     <h2 class="reveal">A decade of building, end to end.</h2>
     <p class="sec-intro reveal">Beyond the headline work, a broad base of design, controls, and software projects — the range that comes from a robotics program spanning ME, EE, and CS.</p>
-    <figure class="banner reveal"><img data-src="images/frc-2019.jpg" alt="FIRST Robotics Competition" ph="FIRST Robotics"></figure>
+    <figure class="banner fit reveal"><img data-src="images/frc-2019.jpg" alt="FIRST Robotics Competition" ph="FIRST Robotics"></figure>
     <div class="found">
       <div class="fitem reveal"><div class="ic">// mechanism</div><h4>Cycloidal &amp; Harmonic Drives</h4><p>Custom precision gearboxes and the "pizza-moving" robot built around them.</p></div>
       <div class="fitem reveal"><div class="ic">// robotics</div><h4>Educational Continuum Robot</h4><p>A flexible-backbone continuum robot (EduCtR) designed to teach continuum kinematics.</p></div>
@@ -364,7 +370,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px;font-fam
 <section id="beyond">
   <div class="wrap">
     <div class="beyond">
-      <div class="photo reveal"><img data-src="images/selfie.jpg" alt="Andy Strauss" ph="Andy"></div>
+      <div class="photo reveal"><img data-src="images/bjj.jpg" alt="Andy Strauss at a Brazilian Jiu-Jitsu competition" ph="BJJ competition"></div>
       <div class="reveal">
         <div class="sec-label">Beyond the bench</div>
         <h2>Patience, built off the clock.</h2>
